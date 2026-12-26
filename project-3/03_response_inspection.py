@@ -30,6 +30,7 @@ while True:
 
     question = input("You: ").strip()
     if question == 'q':
+        print("Goodbye!")
         break
     response = chat(question)
     print(response)
