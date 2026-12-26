@@ -23,4 +23,4 @@ print("Status:", response.status)
 print("Usage:", response.usage)
 
 # Inspect the complete response
-print(response.model_dump_json(indent=2))
+# print(response.model_dump_json(indent=2))
