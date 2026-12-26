@@ -1,0 +1,1 @@
+{'user_message': 'hello, how are you, i am Nitish kumar', 'bot_response': [Choice(finish_reason='stop', index=0, logprobs=None, message=ChatCompletionMessage(content="Hello Nitish Kumar! I'm here to help you. How can I assist you today?", refusal=None, role='assistant', annotations=[], audio=None, function_call=None, tool_calls=None))]}
