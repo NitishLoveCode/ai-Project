@@ -11,9 +11,13 @@ client = OpenAI(
 
 MODAL = os.getenv('OPEN_AI_MODEL')
 
-def chat(prompt: str) -> str:
+def chat(
+        prompt: str,
+        instructions: str = 'you are a helpfull assistent'
+        ) -> str:
     response = client.responses.create(
         model=MODAL,
+        instructions=instructions, # This is instruction that you can add additionaly
         input=prompt,
         max_output_tokens=300
     )
